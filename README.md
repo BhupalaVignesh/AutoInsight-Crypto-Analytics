@@ -46,11 +46,31 @@ AutoInsight is a real-time cryptocurrency market analytics platform that collect
 - `test_validation.py` – Data validation testing.
 - `start_autoinsight.bat` – Application startup script.
 
+---
+
+## Dashboard Preview
+
+### Page 1 – Cryptocurrency Market Overview
+
+![Dashboard Page 1](screenshots/dashboard_page1.png)
+
+### Page 2 – Detailed Market Analytics
+
+![Dashboard Page 2](screenshots/dashboard_page2.png)
+
+## Power BI Dashboard
+
+Download the interactive Power BI dashboard:
+
+[AutoInsight Dashboard (.pbix)](dashboard/AutoInsight_Dashboard.pbix)
+
+Note: Live updates require a running data collection pipeline and access to a configured PostgreSQL database. The dashboard does not automatically connect to the author's local database.
+
 ## Security
 Database credentials are managed through environment variables. The `.env` file is excluded from version control using `.gitignore`.
 
 ## Author
-**Bhupala Vignesh**
+**Lagisetty Bhupala Vignesh**
 
 - GitHub: https://github.com/BhupalaVignesh
 - LinkedIn: https://www.linkedin.com/in/lagisetty-bhupala-vignesh/
