@@ -62,7 +62,7 @@ AutoInsight is a real-time cryptocurrency market analytics platform that collect
 
 Download the interactive Power BI dashboard:
 
-[AutoInsight Dashboard (.pbix)](dashboard/AutoInsight_Dashboard.pbix)
+[AutoInsight Dashboard (.pbix)](https://github.com/BhupalaVignesh/AutoInsight-Crypto-Analytics/tree/main/Dashboard.pbix)
 
 Note: Live updates require a running data collection pipeline and access to a configured PostgreSQL database. The dashboard does not automatically connect to the author's local database.
 
