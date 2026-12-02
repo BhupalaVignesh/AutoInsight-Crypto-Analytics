@@ -52,11 +52,11 @@ AutoInsight is a real-time cryptocurrency market analytics platform that collect
 
 ### Page 1 – Cryptocurrency Market Overview
 
-![Dashboard Page 1](screenshots/dashboard_page1.png)
+![Dashboard Page 1](https://github.com/BhupalaVignesh/AutoInsight-Crypto-Analytics/blob/main/Screenshots%20of%20Dashboard/Page-1.png)
 
 ### Page 2 – Detailed Market Analytics
 
-![Dashboard Page 2](screenshots/dashboard_page2.png)
+![Dashboard Page 2](https://github.com/BhupalaVignesh/AutoInsight-Crypto-Analytics/blob/main/Screenshots%20of%20Dashboard/Page-2.png)
 
 ## Power BI Dashboard
 
